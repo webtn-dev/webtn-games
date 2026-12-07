@@ -1,670 +1,1112 @@
+
 <!DOCTYPE html>
-<html lang="en" data-title-key="hub.docTitle">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Web Games — Free Online Games, No Install, No Signup</title>
-<meta name="description" content="A collection of free online games you can play instantly in your browser. Arcade, puzzle and classic games — no install, no signup, no downloads. Works on mobile and desktop.">
-<meta name="keywords" content="free online games,web games,browser games,no install games,html5 games,arcade games,puzzle games,2048,snake,minesweeper,breakout,tetris,pong,space shooter,doodle jump,dino run,whack a mole,tic tac toe,connect four,memory match,stack tower,piano tiles,slide puzzle,15 puzzle,cross road,fruit slice,reaction game,bubble shooter,sudoku,merge game,suika game">
-<meta name="author" content="mashukui">
-<meta name="google-site-verification" content="VBp9OyCZZjw439QgAt8wrewibewVNNopDWX4GSltqPc">
-<meta property="og:title" content="Web Games — Free Online Games, No Install, No Signup">
-<meta property="og:description" content="Instant-play HTML5 arcade, puzzle and classic games. Open a card, start playing. Works on mobile & desktop.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4285F4">
+<meta name="color-scheme" content="light">
+<title>WEBTN Games | ألعاب مجانية مباشرة في المتصفح</title>
+<meta name="description" content="اكتشف مجموعة WEBTN Games من 48 لعبة مجانية تعمل مباشرة في المتصفح دون تحميل أو تسجيل. ألعاب أركيد وألغاز وألعاب كلاسيكية وتحديات ممتعة.">
+<meta name="keywords" content="WEBTN Games, ألعاب مجانية, ألعاب متصفح, ألعاب HTML5, ألعاب أركيد, ألعاب ألغاز, ألعاب كلاسيكية">
+<meta name="author" content="WEBTN">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://webtn-dev.github.io/webtn-games/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+<meta property="og:title" content="WEBTN Games | ألعاب مجانية">
+<meta property="og:description" content="48 لعبة مجانية يمكنك لعبها مباشرة في المتصفح دون تحميل أو تسجيل.">
+<meta property="og:url" content="https://webtn-dev.github.io/webtn-games/">
+<meta property="og:site_name" content="WEBTN Games">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%234285F4'/%3E%3Cpath d='M25 27h50v12H56v35H44V39H25z' fill='white'/%3E%3Ccircle cx='73' cy='72' r='8' fill='%23FBBC04'/%3E%3C/svg%3E">
+
 <style>
-  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background: linear-gradient(160deg, #1a2a3a 0%, #2d4a5e 100%);
-    min-height: 100vh; color: #fff;
-    display: flex; flex-direction: column; align-items: center;
-    padding: 40px 16px 32px; user-select: none;
+:root {
+  --blue: #4285F4;
+  --blue-dark: #1a73e8;
+  --red: #EA4335;
+  --yellow: #FBBC04;
+  --green: #34A853;
+  --ink: #202124;
+  --muted: #70757a;
+  --line: #e8eaed;
+  --surface: #ffffff;
+  --background: #f8fafd;
+  --radius: 18px;
+  --content: 1240px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--ink);
+  font-family: "Tajawal", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.header-inner {
+  max-width: var(--content);
+  margin: auto;
+  min-height: 68px;
+  padding: 0 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-weight: 800;
+  font-size: 21px;
+  letter-spacing: -.4px;
+}
+
+.brand-mark {
+  width: 39px;
+  height: 39px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: var(--blue);
+  color: white;
+  font-size: 22px;
+  font-weight: 800;
+  position: relative;
+  overflow: hidden;
+}
+
+.brand-mark::after {
+  content: "";
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--yellow);
+  bottom: 5px;
+  left: 5px;
+}
+
+.brand-name span:nth-child(1) { color: var(--blue); }
+.brand-name span:nth-child(2) { color: var(--red); }
+.brand-name span:nth-child(3) { color: var(--yellow); }
+.brand-name span:nth-child(4) { color: var(--green); }
+
+.header-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: #5f6368;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.header-links a:hover {
+  color: var(--blue);
+}
+
+.header-badge {
+  background: #e8f0fe;
+  color: var(--blue-dark);
+  padding: 6px 12px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+main {
+  max-width: var(--content);
+  margin: auto;
+  padding: 0 22px;
+}
+
+.hero {
+  margin-top: 30px;
+  padding: 48px 38px;
+  border-radius: 25px;
+  background: #fff;
+  border: 1px solid var(--line);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero::before {
+  width: 230px;
+  height: 230px;
+  background: rgba(66, 133, 244, .07);
+  top: -125px;
+  left: -55px;
+}
+
+.hero::after {
+  width: 120px;
+  height: 120px;
+  background: rgba(251, 188, 4, .09);
+  bottom: -75px;
+  left: 180px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+}
+
+.hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--blue-dark);
+  background: #e8f0fe;
+  padding: 6px 13px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  font-size: clamp(29px, 4vw, 43px);
+  line-height: 1.3;
+  margin: 0 0 13px;
+  font-weight: 800;
+  letter-spacing: -.7px;
+}
+
+.hero h1 .blue { color: var(--blue); }
+.hero h1 .red { color: var(--red); }
+.hero h1 .yellow { color: #e6a700; }
+.hero h1 .green { color: var(--green); }
+
+.hero p {
+  color: var(--muted);
+  font-size: 17px;
+  margin: 0;
+  max-width: 620px;
+}
+
+.hero-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 17px;
+  margin-top: 23px;
+}
+
+.hero-point {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #5f6368;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.point-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.point-dot.blue { background: var(--blue); }
+.point-dot.red { background: var(--red); }
+.point-dot.yellow { background: var(--yellow); }
+.point-dot.green { background: var(--green); }
+
+.library {
+  padding: 34px 0 55px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 19px;
+}
+
+.section-heading h2 {
+  font-size: 25px;
+  margin: 0;
+  font-weight: 800;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 4px 0 0;
+}
+
+.game-count {
+  white-space: nowrap;
+  color: var(--blue-dark);
+  background: #e8f0fe;
+  border-radius: 30px;
+  padding: 7px 13px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 20px;
+}
+
+.search-wrap {
+  position: relative;
+  flex: 1;
+  min-width: 180px;
+}
+
+.search-wrap svg {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 19px;
+  height: 19px;
+  stroke: #80868b;
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  height: 48px;
+  border: 1px solid #dadce0;
+  border-radius: 13px;
+  background: white;
+  outline: none;
+  padding: 0 45px 0 15px;
+  color: var(--ink);
+  transition: border-color .15s, box-shadow .15s;
+}
+
+.search-input::placeholder {
+  color: #9aa0a6;
+}
+
+.search-input:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(66, 133, 244, .12);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 23px;
+}
+
+.filter-btn {
+  border: 1px solid #dadce0;
+  background: #fff;
+  color: #5f6368;
+  border-radius: 30px;
+  padding: 8px 17px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background .15s, color .15s, border-color .15s;
+}
+
+.filter-btn:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.filter-btn.active {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: white;
+}
+
+.filter-btn[data-category="arcade"].active { background: var(--blue); }
+.filter-btn[data-category="classic"].active { background: var(--green); border-color: var(--green); }
+.filter-btn[data-category="puzzle"].active { background: #a142f4; border-color: #a142f4; }
+.filter-btn[data-category="action"].active { background: var(--red); border-color: var(--red); }
+
+.results-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 13px;
+}
+
+.results-line strong {
+  color: var(--ink);
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.game-card {
+  min-width: 0;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 17px;
+  display: flex;
+  flex-direction: column;
+  min-height: 190px;
+  position: relative;
+  transition: border-color .16s, box-shadow .16s, transform .16s;
+}
+
+.game-card:hover {
+  border-color: #c5d7f8;
+  box-shadow: 0 5px 18px rgba(60, 64, 67, .08);
+  transform: translateY(-2px);
+}
+
+.card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.game-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #f1f3f4;
+  display: grid;
+  place-items: center;
+  font-size: 27px;
+  flex-shrink: 0;
+}
+
+.category-tag {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 30px;
+  background: #f1f3f4;
+  color: #5f6368;
+}
+
+.category-tag.arcade { background: #e8f0fe; color: #1967d2; }
+.category-tag.classic { background: #e6f4ea; color: #188038; }
+.category-tag.puzzle { background: #f3e8fd; color: #8430ce; }
+.category-tag.action { background: #fce8e6; color: #c5221f; }
+
+.game-card h3 {
+  font-size: 17px;
+  margin: 14px 0 2px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.game-original {
+  font-size: 11px;
+  color: #9aa0a6;
+  direction: ltr;
+  text-align: right;
+}
+
+.game-description {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 8px 0 15px;
+  line-height: 1.5;
+  flex: 1;
+}
+
+.play-link {
+  min-height: 37px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  background: #f1f5fe;
+  color: var(--blue-dark);
+  font-size: 13px;
+  font-weight: 800;
+  transition: background .15s, color .15s;
+}
+
+.play-link:hover {
+  background: var(--blue);
+  color: white;
+}
+
+.play-link svg {
+  width: 15px;
+  height: 15px;
+}
+
+.empty-state {
+  display: none;
+  text-align: center;
+  padding: 55px 15px;
+  border: 1px dashed #dadce0;
+  border-radius: var(--radius);
+  background: white;
+}
+
+.empty-state.show {
+  display: block;
+}
+
+.empty-icon {
+  font-size: 38px;
+  margin-bottom: 8px;
+}
+
+.empty-state h3 {
+  margin: 0 0 5px;
+  font-size: 19px;
+}
+
+.empty-state p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.about-strip {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: white;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.about-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: #e8f0fe;
+  color: var(--blue);
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+}
+
+.about-strip h3 {
+  margin: 0 0 3px;
+  font-size: 16px;
+}
+
+.about-strip p {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0;
+}
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  background: white;
+}
+
+.footer-inner {
+  max-width: var(--content);
+  margin: auto;
+  padding: 23px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a:hover {
+  color: var(--blue);
+}
+
+.footer-credit {
+  text-align: center;
+  border-top: 1px solid #f1f3f4;
+  padding: 12px 15px;
+  font-size: 11px;
+  color: #9aa0a6;
+}
+
+.footer-credit a {
+  color: #5f6368;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 1000px) {
+  .games-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
-  .hero { text-align: center; max-width: 660px; }
-  .hero h1 {
-    font-size: clamp(32px, 6vw, 46px); font-weight: 800; letter-spacing: 1px;
-    text-shadow: 0 3px 0 rgba(0,0,0,.3);
+}
+
+@media (max-width: 680px) {
+  .header-inner {
+    min-height: 60px;
+    padding: 0 15px;
   }
-  .lang-slot { text-align: center; margin-bottom: 16px; }
-  .hero .sub {
-    margin-top: 10px; font-size: 16px; color: rgba(255,255,255,.75); line-height: 1.6;
+
+  .header-links {
+    gap: 10px;
+    font-size: 12px;
   }
-  .hero .sub b { color: #ffd76e; }
-  .games-count {
-    display: inline-block; margin-top: 16px; font-size: 12px; font-weight: 700;
-    background: rgba(255,215,110,.15); color: #ffd76e;
-    padding: 5px 16px; border-radius: 999px; letter-spacing: 1px;
+
+  .header-badge {
+    padding: 5px 9px;
   }
-  h2 {
-    width: 100%; max-width: 900px; margin: 44px 0 14px;
-    font-size: 18px; font-weight: 700; letter-spacing: 2px; color: rgba(255,255,255,.65);
-    text-transform: uppercase;
+
+  main {
+    padding: 0 14px;
   }
-  h2::after { content: ""; display: block; height: 2px; margin-top: 8px;
-    background: linear-gradient(90deg, #ffd76e 0%, rgba(255,215,110,0) 60%); }
+
+  .hero {
+    margin-top: 17px;
+    padding: 32px 22px;
+    border-radius: 20px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .hero-points {
+    gap: 11px 15px;
+  }
+
+  .library {
+    padding-top: 27px;
+  }
+
+  .section-heading h2 {
+    font-size: 22px;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-wrap {
+    width: 100%;
+  }
+
   .filters {
-    width: 100%; max-width: 900px; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px;
+    gap: 7px;
   }
-  .chip {
-    border: none; border-radius: 999px; padding: 8px 18px; cursor: pointer;
-    background: rgba(255,255,255,.1); color: rgba(255,255,255,.75);
-    font-family: inherit; font-size: 13px; font-weight: 700; letter-spacing: .5px;
-    transition: background .15s ease, color .15s ease, transform .1s ease;
+
+  .filter-btn {
+    padding: 7px 13px;
+    font-size: 13px;
   }
-  .chip:hover { background: rgba(255,255,255,.18); transform: translateY(-1px); }
-  .chip.active { background: #ff9f1c; color: #fff; }
-  .chip .num { opacity: .6; font-weight: 600; margin-left: 4px; }
-  .grid {
-    width: 100%; max-width: 900px;
-    display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-    gap: 18px;
+
+  .games-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
   }
-  .card {
-    background: rgba(255,255,255,.06);
-    border: 1px solid rgba(255,255,255,.1);
-    border-radius: 16px; padding: 26px 20px 22px;
-    display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px;
-    text-decoration: none; color: #fff; position: relative;
-    transition: transform .15s ease, background .15s ease, border-color .15s ease;
+
+  .game-card {
+    padding: 13px;
+    min-height: 183px;
+    border-radius: 15px;
   }
-  .card:hover, .card:focus-visible {
-    transform: translateY(-4px);
-    background: rgba(255,255,255,.1);
-    border-color: rgba(255,215,110,.5);
-    outline: none;
+
+  .game-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 24px;
   }
-  .hidden { display: none !important; }
-  .card .badge {
-    position: absolute; top: 12px; right: 12px;
-    font-size: 10px; font-weight: 800; letter-spacing: 1px;
-    background: rgba(255,255,255,.12); color: rgba(255,255,255,.7);
-    padding: 3px 9px; border-radius: 999px;
+
+  .game-card h3 {
+    font-size: 15px;
+    margin-top: 12px;
   }
-  .card .icon { font-size: 52px; line-height: 1; }
-  .card .name { font-size: 20px; font-weight: 800; letter-spacing: .5px; }
-  .card .desc { font-size: 13px; color: rgba(255,255,255,.65); line-height: 1.5; min-height: 40px; }
-  .card .play { margin-top: 6px; font-size: 13px; font-weight: 800; letter-spacing: 1px; color: #ffd76e; }
-  .card .play::after { content: " →"; }
-  .empty {
-    width: 100%; max-width: 900px; text-align: center; padding: 40px;
-    color: rgba(255,255,255,.5); font-size: 14px;
+
+  .game-description {
+    font-size: 12px;
   }
-  .about, .contribute {
-    width: 100%; max-width: 900px; margin-top: 44px;
-    background: rgba(255,255,255,.05); border-radius: 16px; padding: 24px;
-    font-size: 14px; color: rgba(255,255,255,.75); line-height: 1.8;
+
+  .category-tag {
+    font-size: 10px;
+    padding: 3px 7px;
   }
-  .contribute { margin-top: 16px; background: none; border: 1px dashed rgba(255,215,110,.4); }
-  .about b, .contribute b { color: #fff; }
-  .contribute a { color: #ffd76e; }
-  .footer {
-    margin-top: 44px; color: rgba(255,255,255,.5); font-size: 12px;
-    text-align: center; line-height: 1.9;
+
+  .about-strip {
+    padding: 16px;
+    gap: 12px;
   }
-  .footer a { color: rgba(255,255,255,.8); text-decoration: none; }
-  .footer a:hover { color: #ffd76e; }
+
+  .footer-inner {
+    padding: 20px 15px;
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 360px) {
+  .games-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .game-card {
+    padding: 10px;
+  }
+
+  .game-card h3 {
+    font-size: 14px;
+  }
+
+  .game-description {
+    font-size: 11px;
+  }
+
+  .header-links a:first-child {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
 </style>
-<script src="i18n.js"></script>
-<!-- seo:start -->
-<link rel="canonical" href="https://mashukui.github.io/web-games/">
-<link rel="alternate" hreflang="en" href="https://mashukui.github.io/web-games/">
-<link rel="alternate" hreflang="zh" href="https://mashukui.github.io/web-games/?lang=zh">
-<link rel="alternate" hreflang="es" href="https://mashukui.github.io/web-games/?lang=es">
-<link rel="alternate" hreflang="pt" href="https://mashukui.github.io/web-games/?lang=pt">
-<link rel="alternate" hreflang="fr" href="https://mashukui.github.io/web-games/?lang=fr">
-<link rel="alternate" hreflang="de" href="https://mashukui.github.io/web-games/?lang=de">
-<link rel="alternate" hreflang="ja" href="https://mashukui.github.io/web-games/?lang=ja">
-<link rel="alternate" hreflang="ko" href="https://mashukui.github.io/web-games/?lang=ko">
-<link rel="alternate" hreflang="x-default" href="https://mashukui.github.io/web-games/">
-<!-- seo:end -->
+
+<script type="application/ld+json" id="games-schema">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "WEBTN Games",
+  "url": "https://webtn-dev.github.io/webtn-games/",
+  "description": "مجموعة ألعاب مجانية تعمل مباشرة في المتصفح"
+}
+</script>
 </head>
+
 <body>
 
-<div class="hero">
-  <div class="lang-slot" data-lang-switcher></div>
-  <h1 data-i18n="hub.title">🎮 Web Games</h1>
-  <div class="sub" data-i18n-html="hub.tagline">
-    Free online games you can play <b>instantly</b> — no install, no signup, no downloads.<br>
-    Pure HTML5. Works on your phone, tablet, and desktop.
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="./" aria-label="WEBTN Games - الصفحة الرئيسية">
+      <span class="brand-mark">W</span>
+      <span class="brand-name"><span>W</span><span>E</span><span>B</span><span>TN</span> Games</span>
+    </a>
+
+    <nav class="header-links" aria-label="القائمة الرئيسية">
+      <a href="https://webtn.ahlamontada.com/" target="_blank" rel="noopener noreferrer">منتدى WEBTN</a>
+      <span class="header-badge">48 لعبة مجانية</span>
+    </nav>
   </div>
-  <div class="games-count" id="games-count">48 GAMES · ALL FREE · ZERO INSTALL</div>
-</div>
+</header>
 
-<h2 data-i18n="hub.heading">Games</h2>
-<div class="filters" id="filters"></div>
-<div class="grid" id="games-grid">
-<!-- games:start -->
-  <a class="card" href="ant-flap/" data-cat="Arcade">
-    <span class="badge">ARCADE</span>
-    <div class="icon" aria-hidden="true">🐜</div>
-    <div class="name">Ant Flap</div>
-    <div class="desc">A tiny flying ant adventure. Tap to flap, squeeze through the branches.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="ant-jump/" data-cat="Arcade">
-    <span class="badge">ARCADE</span>
-    <div class="icon" aria-hidden="true">🦗</div>
-    <div class="name">Ant Jump</div>
-    <div class="desc">Bounce the ant up endless platforms. Moving, fragile and springy ones ahead.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="block-drop/" data-cat="Arcade">
-    <span class="badge">ARCADE</span>
-    <div class="icon" aria-hidden="true">🧊</div>
-    <div class="name">Block Drop</div>
-    <div class="desc">Falling blocks, perfect clears. Speed up, survive, stack them high.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="breakout/" data-cat="Arcade">
-    <span class="badge">ARCADE</span>
-    <div class="icon" aria-hidden="true">🧱</div>
-    <div class="name">Breakout</div>
-    <div class="desc">Smash every brick with angle-perfect paddle physics. Three lives, endless levels.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="paddle-duel/" data-cat="Arcade">
-    <span class="badge">ARCADE</span>
-    <div class="icon" aria-hidden="true">🏓</div>
-    <div class="name">Paddle Duel</div>
-    <div class="desc">Pong-style paddle duel vs AI in three difficulties. First to 7 wins.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="stack-tower/" data-cat="Arcade">
-    <span class="badge">ARCADE</span>
-    <div class="icon" aria-hidden="true">🏗️</div>
-    <div class="name">Stack Tower</div>
-    <div class="desc">One tap, one block. Line up each layer and build the tallest tower you can.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="whack-a-mole/" data-cat="Arcade">
-    <span class="badge">ARCADE</span>
-    <div class="icon" aria-hidden="true">🔨</div>
-    <div class="name">Whack-a-Mole</div>
-    <div class="desc">60 seconds of pure reflex. Whack the moles, grab the gold, dodge the bombs.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="snake/" data-cat="Classic">
-    <span class="badge">CLASSIC</span>
-    <div class="icon" aria-hidden="true">🐍</div>
-    <div class="name">Snake</div>
-    <div class="desc">The all-time classic. Eat, grow, speed up — just don't bite yourself.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="tic-tac-toe/" data-cat="Classic">
-    <span class="badge">CLASSIC</span>
-    <div class="icon" aria-hidden="true">🎯</div>
-    <div class="name">Tic Tac Toe</div>
-    <div class="desc">Three in a row against an unbeatable AI — or grab a friend for two-player mode.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="connect-four/" data-cat="Classic">
-    <span class="badge">CLASSIC</span>
-    <div class="icon" aria-hidden="true">🔴</div>
-    <div class="name">Connect Four</div>
-    <div class="desc">Drop a disc, line up four. Beat the computer in three difficulties.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="2048/" data-cat="Puzzle">
-    <span class="badge">PUZZLE</span>
-    <div class="icon" aria-hidden="true">🧮</div>
-    <div class="name">2048</div>
-    <div class="desc">Swipe and merge the tiles. Reach 2048, then keep going.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="minesweeper/" data-cat="Puzzle">
-    <span class="badge">PUZZLE</span>
-    <div class="icon" aria-hidden="true">💣</div>
-    <div class="name">Minesweeper</div>
-    <div class="desc">Three difficulties, first-click-safe. Flag the mines, clear the field.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="memory-match/" data-cat="Puzzle">
-    <span class="badge">PUZZLE</span>
-    <div class="icon" aria-hidden="true">🃏</div>
-    <div class="name">Memory Match</div>
-    <div class="desc">Flip two cards, remember what you saw, find every pair in three difficulties.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="star-defender/" data-cat="Action">
-    <span class="badge">ACTION</span>
-    <div class="icon" aria-hidden="true">🚀</div>
-    <div class="name">Star Defender</div>
-    <div class="desc">Wave after wave of enemies. Shoot, dodge, survive as long as you can.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="dino-run/" data-cat="Action">
-    <span class="badge">ACTION</span>
-    <div class="icon" aria-hidden="true">🦖</div>
-    <div class="name">Dino Run</div>
-    <div class="desc">Endless desert dash. Jump the cacti, duck the birds — the desert only gets faster.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="piano-tap/" data-cat="Arcade">
-    <span class="badge">ARCADE</span>
-    <div class="icon" aria-hidden="true">🎹</div>
-    <div class="name">Piano Tap</div>
-    <div class="desc">Smash the lowest black tile before the board rolls past. Touch the white and you are out.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="cross-road/" data-cat="Arcade">
-    <span class="badge">ARCADE</span>
-    <div class="icon" aria-hidden="true">🐸</div>
-    <div class="name">Cross Road</div>
-    <div class="desc">Hop one tile at a time, dodge the traffic and ride the logs across the river.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="slide-puzzle/" data-cat="Puzzle">
-    <span class="badge">PUZZLE</span>
-    <div class="icon" aria-hidden="true">🧩</div>
-    <div class="name">Slide Puzzle</div>
-    <div class="desc">The classic 15 puzzle. Slide the tiles back into order in as few moves as you can.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="fruit-slice/" data-cat="Action">
-    <span class="badge">ACTION</span>
-    <div class="icon" aria-hidden="true">🔪</div>
-    <div class="name">Fruit Slice</div>
-    <div class="desc">Swipe through the fruit, chain combos, and keep well clear of the bombs.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="bubble-shooter/" data-cat="Arcade">
-    <span class="badge">ARCADE</span>
-    <div class="icon" aria-hidden="true">🫧</div>
-    <div class="name">Bubble Shooter</div>
-    <div class="desc">Aim, fire, match three or more to pop. Cut a cluster loose and everything below falls.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="sudoku/" data-cat="Puzzle">
-    <span class="badge">PUZZLE</span>
-    <div class="icon" aria-hidden="true">🔢</div>
-    <div class="name">Sudoku</div>
-    <div class="desc">Fill every row, column and 3×3 box with 1–9. Three difficulties — every puzzle has exactly one solution.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="merge-drop/" data-cat="Puzzle">
-    <span class="badge">PUZZLE</span>
-    <div class="icon" aria-hidden="true">🍉</div>
-    <div class="name">Merge Drop</div>
-    <div class="desc">Drop the fruit, merge the matching pairs, grow all the way to the giant. Keep the pile below the line.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="water-sort/" data-cat="Puzzle">
-    <span class="badge">PUZZLE</span>
-    <div class="icon" aria-hidden="true">🧪</div>
-    <div class="name">Water Sort</div>
-    <div class="desc">Pour the coloured liquids between tubes until every tube holds a single colour. Every deal is verified solvable.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="slingshot/" data-cat="Action">
-    <span class="badge">ACTION</span>
-    <div class="icon" aria-hidden="true">🏹</div>
-    <div class="name">Slingshot</div>
-    <div class="desc">Pull back the band, follow the dotted arc and release — the bullseye is worth 100.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="helix-drop/" data-cat="Action">
-    <span class="badge">ACTION</span>
-    <div class="icon" aria-hidden="true">🌀</div>
-    <div class="name">Helix Drop</div>
-    <div class="desc">Spin the helix tower so the ball drops through every gap — red segments end the run.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="gem-match/" data-cat="Puzzle">
-    <span class="badge">PUZZLE</span>
-    <div class="icon" aria-hidden="true">💎</div>
-    <div class="name">Gem Match</div>
-    <div class="desc">Swap neighbouring gems, line up three or more and chain cascades for bonus points.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="maze-muncher/" data-cat="Arcade">
-    <span class="badge">ARCADE</span>
-    <div class="icon" aria-hidden="true">🟡</div>
-    <div class="name">Maze Muncher</div>
-    <div class="desc">Eat every dot, dodge four hunting ghosts, and grab a power pellet to bite back.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="air-hockey/" data-cat="Arcade">
-    <span class="badge">ARCADE</span>
-    <div class="icon" aria-hidden="true">🏒</div>
-    <div class="name">Air Hockey</div>
-    <div class="desc">Drag your mallet, shoot the puck with real physics, first to seven goals wins.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="reversi/" data-cat="Classic">
-    <span class="badge">CLASSIC</span>
-    <div class="icon" aria-hidden="true">⚪</div>
-    <div class="name">Reversi</div>
-    <div class="desc">Flank your opponent's discs to flip them. Three AI levels, legal moves highlighted.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="battleship/" data-cat="Classic">
-    <span class="badge">CLASSIC</span>
-    <div class="icon" aria-hidden="true">🚢</div>
-    <div class="name">Battleship</div>
-    <div class="desc">Place your fleet, then hunt five hidden enemy ships. Three AI levels, one-tap random placement.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="sokoban/" data-cat="Puzzle">
-    <span class="badge">PUZZLE</span>
-    <div class="icon" aria-hidden="true">📦</div>
-    <div class="name">Sokoban</div>
-    <div class="desc">Push every crate onto a target. 30 levels, unlimited undo, stuck warning.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="lights-out/" data-cat="Puzzle">
-    <span class="badge">PUZZLE</span>
-    <div class="icon" aria-hidden="true">💡</div>
-    <div class="name">Lights Out</div>
-    <div class="desc">Tap a light to flip it and its four neighbours — switch them all off. Every puzzle is solvable.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="hanoi/" data-cat="Puzzle">
-    <span class="badge">PUZZLE</span>
-    <div class="icon" aria-hidden="true">🗼</div>
-    <div class="name">Tower of Hanoi</div>
-    <div class="desc">Move the whole tower to the last peg, one disk at a time — 5 levels, unlimited undo.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="pipe-connect/" data-cat="Puzzle">
-    <span class="badge">PUZZLE</span>
-    <div class="icon" aria-hidden="true">🔧</div>
-    <div class="name">Pipe Connect</div>
-    <div class="desc">Rotate the pipes until water reaches the outlet — 12 levels, every board solvable.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="rush-hour/" data-cat="Puzzle">
-    <span class="badge">PUZZLE</span>
-    <div class="icon" aria-hidden="true">🚗</div>
-    <div class="name">Rush Hour</div>
-    <div class="desc">Slide the blocking cars aside and drive the red car out of the 6x6 traffic jam. 12 generated levels, every one solvable.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="mahjong-link/" data-cat="Puzzle">
-    <span class="badge">PUZZLE</span>
-    <div class="icon" aria-hidden="true">🀄</div>
-    <div class="name">Mahjong Link</div>
-    <div class="desc">Pair identical tiles with a path of at most two turns. Ten timed levels, and the board never dead-ends.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="nonogram/" data-cat="Puzzle">
-    <span class="badge">PUZZLE</span>
-    <div class="icon" aria-hidden="true">🎨</div>
-    <div class="name">Nonogram</div>
-    <div class="desc">Use the number clues to fill the grid. 12 levels, every puzzle checked for a unique solution.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="checkers/" data-cat="Classic">
-    <span class="badge">CLASSIC</span>
-    <div class="icon" aria-hidden="true">🔵</div>
-    <div class="name">Checkers</div>
-    <div class="desc">Forced captures, chain jumps and crowned kings against a computer that really searches ahead.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="snakes-ladders/" data-cat="Classic">
-    <span class="badge">CLASSIC</span>
-    <div class="icon" aria-hidden="true">🎲</div>
-    <div class="name">Snakes and Ladders</div>
-    <div class="desc">Roll the dice and race the CPU to square 100 — ladders lift you, snakes drag you back.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="hoop-shot/" data-cat="Action">
-    <span class="badge">ACTION</span>
-    <div class="icon" aria-hidden="true">🏀</div>
-    <div class="name">Hoop Shot</div>
-    <div class="desc">Drag back, release, and sink baskets through a moving hoop. 60 seconds, combo multipliers, no defence.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="mini-golf/" data-cat="Action">
-    <span class="badge">ACTION</span>
-    <div class="icon" aria-hidden="true">⛳</div>
-    <div class="name">Mini Golf</div>
-    <div class="desc">Nine hand-built holes — drag back, release and putt around sand, water and walls.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="helicopter/" data-cat="Arcade">
-    <span class="badge">ARCADE</span>
-    <div class="icon" aria-hidden="true">🚁</div>
-    <div class="name">Helicopter</div>
-    <div class="desc">Hold to climb through an endless cave that keeps narrowing. One touch of rock ends the run.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="balloon-pop/" data-cat="Arcade">
-    <span class="badge">ARCADE</span>
-    <div class="icon" aria-hidden="true">🎈</div>
-    <div class="name">Balloon Pop</div>
-    <div class="desc">Burst every balloon, dodge the bombs and chain a combo in 60 seconds.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="simon-says/" data-cat="Arcade">
-    <span class="badge">ARCADE</span>
-    <div class="icon" aria-hidden="true">🎵</div>
-    <div class="name">Simon Says</div>
-    <div class="desc">Watch the four lights and repeat the pattern. One extra step every round.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="gomoku/" data-cat="Classic">
-    <span class="badge">CLASSIC</span>
-    <div class="icon" aria-hidden="true">⚫</div>
-    <div class="name">Gomoku</div>
-    <div class="desc">Classic five in a row against a smart computer on a 15×15 board.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="mancala/" data-cat="Classic">
-    <span class="badge">CLASSIC</span>
-    <div class="icon" aria-hidden="true">🫘</div>
-    <div class="name">Mancala</div>
-    <div class="desc">Sow seeds, capture from empty pits and earn extra turns in this classic Mancala board.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="bowling/" data-cat="Action">
-    <span class="badge">ACTION</span>
-    <div class="icon" aria-hidden="true">🎳</div>
-    <div class="name">Bowling</div>
-    <div class="desc">Swipe up to bowl: aim the line, add spin and chase a perfect 300.</div>
-    <div class="play">PLAY</div>
-  </a>
-  <a class="card" href="penalty-kick/" data-cat="Action">
-    <span class="badge">ACTION</span>
-    <div class="icon" aria-hidden="true">⚽</div>
-    <div class="name">Penalty Kick</div>
-    <div class="desc">Shoot and save in a five-round shootout — beat the keeper, then guess the right corner.</div>
-    <div class="play">PLAY</div>
-  </a>
-<!-- games:end -->
-</div>
-<div class="empty hidden" id="empty" data-i18n="hub.empty">No games in this category yet.</div>
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-label">
+        <span>✦</span>
+        <span>مرحباً بك في عالم الألعاب</span>
+      </div>
 
-<div class="about" data-i18n-html="hub.about">
-  <b>About this collection.</b>
-  Every game here is a single self-contained HTML file — no frameworks, no build tools, no tracking,
-  no external assets. Open a card and you're playing in under a second. Best scores are saved locally
-  in your browser. Free and open source under the MIT license.
-</div>
+      <h1>
+        استمتع باللعب مع
+        <span class="blue">WEB</span><span class="red">TN</span>
+        <span class="green">Games</span>
+      </h1>
 
-<div class="contribute" data-i18n-html="hub.contribute">
-  🛠️ <b>Want to add a game?</b> This is an open collection —
-  build a single-file, zero-dependency HTML5 game, add it to the registry, and
-  <a href="https://github.com/mashukui/web-games" target="_blank" rel="noopener">open a pull request</a>.
-  See the <a href="https://github.com/mashukui/web-games#add-a-game" target="_blank" rel="noopener">contributing guide</a> in the README.
-</div>
+      <p>
+        مجموعة متنوعة من الألعاب المجانية التي يمكنك تشغيلها مباشرة في متصفحك.
+        اختر لعبتك المفضلة، وابدأ التحدي دون تحميل أو تسجيل.
+      </p>
 
-<div class="footer">
-  <span data-i18n="common.madeBy">Made by</span> <a href="https://github.com/mashukui" target="_blank" rel="noopener">@mashukui</a> ·
-  <span data-i18n="hub.openSource">Free &amp; open source on</span> <a href="https://github.com/mashukui/web-games" target="_blank" rel="noopener">GitHub</a><br>
-  <span data-i18n="hub.alsoTry">Also try</span> <a href="https://saveone.pro" target="_blank" rel="noopener">SaveOne</a> <span data-i18n="common.freeVideo">— free online video downloader</span>
-</div>
+      <div class="hero-points">
+        <div class="hero-point"><span class="point-dot blue"></span> مجانية بالكامل</div>
+        <div class="hero-point"><span class="point-dot red"></span> دون تحميل</div>
+        <div class="hero-point"><span class="point-dot yellow"></span> دون تسجيل</div>
+        <div class="hero-point"><span class="point-dot green"></span> تعمل في المتصفح</div>
+      </div>
+    </div>
+  </section>
 
-<script type="application/ld+json" id="ld-json"></script>
+  <section class="library" id="games">
+    <div class="section-heading">
+      <div>
+        <h2>مكتبة الألعاب</h2>
+        <p>اكتشف ألعاباً متنوعة واختر ما يناسبك</p>
+      </div>
+      <span class="game-count" id="total-count">48 لعبة</span>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-4-4"></path>
+        </svg>
+        <input
+          class="search-input"
+          id="game-search"
+          type="search"
+          placeholder="ابحث عن لعبة..."
+          autocomplete="off"
+          aria-label="ابحث عن لعبة"
+        >
+      </div>
+    </div>
+
+    <div class="filters" role="group" aria-label="تصفية الألعاب">
+      <button class="filter-btn active" type="button" data-category="all" aria-pressed="true">الكل</button>
+      <button class="filter-btn" type="button" data-category="arcade" aria-pressed="false">أركيد</button>
+      <button class="filter-btn" type="button" data-category="classic" aria-pressed="false">كلاسيكية</button>
+      <button class="filter-btn" type="button" data-category="puzzle" aria-pressed="false">ألغاز</button>
+      <button class="filter-btn" type="button" data-category="action" aria-pressed="false">حركة</button>
+    </div>
+
+    <div class="results-line">
+      <span id="results-label">جميع الألعاب</span>
+      <span>النتائج: <strong id="results-count">48</strong></span>
+    </div>
+
+    <div class="games-grid" id="games-grid" aria-live="polite"></div>
+
+    <div class="empty-state" id="empty-state">
+      <div class="empty-icon">🔎</div>
+      <h3>لم نعثر على ألعاب مطابقة</h3>
+      <p>جرّب كلمة بحث أخرى أو اختر تصنيفاً مختلفاً.</p>
+    </div>
+  </section>
+
+  <section class="about-strip">
+    <div class="about-icon">🎮</div>
+    <div>
+      <h3>اللعب أصبح أسهل</h3>
+      <p>اختر اللعبة التي تريدها واستمتع بها مباشرة. المجموعة متوافقة مع المتصفحات الحديثة.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>© <span id="current-year">2026</span> WEBTN Games</div>
+    <div class="footer-links">
+      <a href="https://webtn.ahlamontada.com/" target="_blank" rel="noopener noreferrer">منتدى WEBTN</a>
+      <a href="https://github.com/webtn-dev/webtn-games" target="_blank" rel="noopener noreferrer">مستودع المشروع</a>
+      <a href="https://github.com/mashukui/web-games" target="_blank" rel="noopener noreferrer">المصدر الأصلي</a>
+    </div>
+  </div>
+  <div class="footer-credit">
+    الألعاب الأصلية من مشروع
+    <a href="https://github.com/mashukui/web-games" target="_blank" rel="noopener noreferrer">mashukui/web-games</a>
+    ومرخصة بموجب MIT License. جميع الحقوق المتعلقة بالمشروع الأصلي محفوظة لأصحابها.
+  </div>
+</footer>
+
 <script>
-(function () {
-  'use strict';
+"use strict";
 
-  // ===== Game registry (single source of truth — add one entry per game) =====
-  var GAMES = [
-    { id: 'ant-flap',      icon: '🐜', nameKey: 'game.ant-flap',      descKey: 'hub.desc.ant-flap',      category: 'Arcade' },
-    { id: 'ant-jump',      icon: '🦗', nameKey: 'game.ant-jump',      descKey: 'hub.desc.ant-jump',      category: 'Arcade' },
-    { id: 'block-drop',    icon: '🧊', nameKey: 'game.block-drop',    descKey: 'hub.desc.block-drop',    category: 'Arcade' },
-    { id: 'breakout',      icon: '🧱', nameKey: 'game.breakout',      descKey: 'hub.desc.breakout',      category: 'Arcade' },
-    { id: 'paddle-duel',   icon: '🏓', nameKey: 'game.paddle-duel',   descKey: 'hub.desc.paddle-duel',   category: 'Arcade' },
-    { id: 'stack-tower',   icon: '🏗️', nameKey: 'game.stack-tower',   descKey: 'hub.desc.stack-tower',   category: 'Arcade' },
-    { id: 'whack-a-mole',  icon: '🔨', nameKey: 'game.whack-a-mole',  descKey: 'hub.desc.whack-a-mole',  category: 'Arcade' },
-    { id: 'snake',         icon: '🐍', nameKey: 'game.snake',         descKey: 'hub.desc.snake',         category: 'Classic' },
-    { id: 'tic-tac-toe',   icon: '🎯', nameKey: 'game.tic-tac-toe',   descKey: 'hub.desc.tic-tac-toe',   category: 'Classic' },
-    { id: 'connect-four',  icon: '🔴', nameKey: 'game.connect-four',  descKey: 'hub.desc.connect-four',  category: 'Classic' },
-    { id: '2048',          icon: '🧮', nameKey: 'game.2048',          descKey: 'hub.desc.2048',          category: 'Puzzle' },
-    { id: 'minesweeper',   icon: '💣', nameKey: 'game.minesweeper',   descKey: 'hub.desc.minesweeper',   category: 'Puzzle' },
-    { id: 'memory-match',  icon: '🃏', nameKey: 'game.memory-match',  descKey: 'hub.desc.memory-match',  category: 'Puzzle' },
-    { id: 'star-defender', icon: '🚀', nameKey: 'game.star-defender', descKey: 'hub.desc.star-defender', category: 'Action' },
-    { id: 'dino-run',      icon: '🦖', nameKey: 'game.dino-run',      descKey: 'hub.desc.dino-run',      category: 'Action' },
-    { id: 'piano-tap',     icon: '🎹', nameKey: 'game.piano-tap',     descKey: 'hub.desc.piano-tap',     category: 'Arcade' },
-    { id: 'cross-road',    icon: '🐸', nameKey: 'game.cross-road',    descKey: 'hub.desc.cross-road',    category: 'Arcade' },
-    { id: 'slide-puzzle',  icon: '🧩', nameKey: 'game.slide-puzzle',  descKey: 'hub.desc.slide-puzzle',  category: 'Puzzle' },
-    { id: 'fruit-slice',   icon: '🔪', nameKey: 'game.fruit-slice',   descKey: 'hub.desc.fruit-slice',   category: 'Action' },
-    { id: 'bubble-shooter',icon: '🫧', nameKey: 'game.bubble-shooter',descKey: 'hub.desc.bubble-shooter',category: 'Arcade' },
-    { id: 'sudoku',        icon: '🔢', nameKey: 'game.sudoku',        descKey: 'hub.desc.sudoku',        category: 'Puzzle' },
-    { id: 'merge-drop',    icon: '🍉', nameKey: 'game.merge-drop',    descKey: 'hub.desc.merge-drop',    category: 'Puzzle' },
-    { id: 'water-sort',    icon: '🧪', nameKey: 'game.water-sort',    descKey: 'hub.desc.water-sort',    category: 'Puzzle' },
-    { id: 'slingshot',     icon: '🏹', nameKey: 'game.slingshot',     descKey: 'hub.desc.slingshot',     category: 'Action' },
-    { id: 'helix-drop',    icon: '🌀', nameKey: 'game.helix-drop',    descKey: 'hub.desc.helix-drop',    category: 'Action' },
-    { id: 'gem-match',     icon: '💎', nameKey: 'game.gem-match',     descKey: 'hub.desc.gem-match',     category: 'Puzzle' },
-    { id: 'maze-muncher',  icon: '🟡', nameKey: 'game.maze-muncher',  descKey: 'hub.desc.maze-muncher',  category: 'Arcade' },
-    { id: 'air-hockey',    icon: '🏒', nameKey: 'game.air-hockey',    descKey: 'hub.desc.air-hockey',    category: 'Arcade' },
-    { id: 'reversi',       icon: '⚪', nameKey: 'game.reversi',       descKey: 'hub.desc.reversi',       category: 'Classic' },
-    { id: 'battleship',    icon: '🚢', nameKey: 'game.battleship',    descKey: 'hub.desc.battleship',    category: 'Classic' },
-    { id: 'sokoban',       icon: '📦', nameKey: 'game.sokoban',       descKey: 'hub.desc.sokoban',       category: 'Puzzle' },
-    { id: 'lights-out',    icon: '💡', nameKey: 'game.lights-out',    descKey: 'hub.desc.lights-out',    category: 'Puzzle' },
-    { id: 'hanoi',         icon: '🗼', nameKey: 'game.hanoi',         descKey: 'hub.desc.hanoi',         category: 'Puzzle' },
-    { id: 'pipe-connect',  icon: '🔧', nameKey: 'game.pipe-connect',  descKey: 'hub.desc.pipe-connect',  category: 'Puzzle' },
-    { id: 'rush-hour',     icon: '🚗', nameKey: 'game.rush-hour',     descKey: 'hub.desc.rush-hour',     category: 'Puzzle' },
-    { id: 'mahjong-link',  icon: '🀄', nameKey: 'game.mahjong-link',  descKey: 'hub.desc.mahjong-link',  category: 'Puzzle' },
-    { id: 'nonogram',      icon: '🎨', nameKey: 'game.nonogram',      descKey: 'hub.desc.nonogram',      category: 'Puzzle' },
-    { id: 'checkers',      icon: '🔵', nameKey: 'game.checkers',      descKey: 'hub.desc.checkers',      category: 'Classic' },
-    { id: 'snakes-ladders',icon: '🎲', nameKey: 'game.snakes-ladders',descKey: 'hub.desc.snakes-ladders',category: 'Classic' },
-    { id: 'hoop-shot',     icon: '🏀', nameKey: 'game.hoop-shot',     descKey: 'hub.desc.hoop-shot',     category: 'Action' },
-    { id: 'mini-golf',     icon: '⛳', nameKey: 'game.mini-golf',     descKey: 'hub.desc.mini-golf',     category: 'Action' },
-    { id: 'helicopter',    icon: '🚁', nameKey: 'game.helicopter',    descKey: 'hub.desc.helicopter',    category: 'Arcade' },
-    { id: 'balloon-pop',   icon: '🎈', nameKey: 'game.balloon-pop',   descKey: 'hub.desc.balloon-pop',   category: 'Arcade' },
-    { id: 'simon-says',    icon: '🎵', nameKey: 'game.simon-says',    descKey: 'hub.desc.simon-says',    category: 'Arcade' },
-    { id: 'gomoku',        icon: '⚫', nameKey: 'game.gomoku',        descKey: 'hub.desc.gomoku',        category: 'Classic' },
-    { id: 'mancala',       icon: '🫘', nameKey: 'game.mancala',       descKey: 'hub.desc.mancala',       category: 'Classic' },
-    { id: 'bowling',       icon: '🎳', nameKey: 'game.bowling',       descKey: 'hub.desc.bowling',       category: 'Action' },
-    { id: 'penalty-kick',  icon: '⚽', nameKey: 'game.penalty-kick',  descKey: 'hub.desc.penalty-kick',  category: 'Action' }
-  ];
+const GAMES = [
+  {id:"ant-flap",icon:"🐜",category:"arcade",name:"النملة الطائرة",original:"Ant Flap",description:"ساعد النملة على الطيران وتجاوز العقبات."},
+  {id:"ant-jump",icon:"🦗",category:"arcade",name:"قفزة النملة",original:"Ant Jump",description:"اقفز وتجاوز التحديات في طريقك."},
+  {id:"block-drop",icon:"🧊",category:"arcade",name:"سقوط المكعبات",original:"Block Drop",description:"رتّب المكعبات وحقق أفضل نتيجة."},
+  {id:"breakout",icon:"🧱",category:"arcade",name:"تحطيم الطوب",original:"Breakout",description:"استخدم المضرب لتدمير جميع الطوب."},
+  {id:"paddle-duel",icon:"🏓",category:"arcade",name:"مبارزة المضارب",original:"Paddle Duel",description:"اختبر مهارتك في مواجهة الخصم."},
+  {id:"stack-tower",icon:"🏗️",category:"arcade",name:"برج المكعبات",original:"Stack Tower",description:"ابنِ برجاً مرتفعاً بتكديس المكعبات."},
+  {id:"whack-a-mole",icon:"🔨",category:"arcade",name:"اضرب الخلد",original:"Whack-a-Mole",description:"كن سريعاً واضرب الأهداف قبل اختفائها."},
+  {id:"snake",icon:"🐍",category:"classic",name:"لعبة الثعبان",original:"Snake",description:"اجمع الطعام واجعل الثعبان ينمو."},
+  {id:"tic-tac-toe",icon:"🎯",category:"classic",name:"إكس أو",original:"Tic Tac Toe",description:"تغلّب على خصمك في لعبة إكس أو."},
+  {id:"connect-four",icon:"🔴",category:"classic",name:"أربعة على التوالي",original:"Connect Four",description:"صف أربعة أقراص للفوز بالمباراة."},
+  {id:"2048",icon:"🧮",category:"puzzle",name:"2048",original:"2048",description:"ادمج الأرقام للوصول إلى الرقم 2048."},
+  {id:"minesweeper",icon:"💣",category:"puzzle",name:"كاسحة الألغام",original:"Minesweeper",description:"اكشف المربعات وتجنب الألغام المخفية."},
+  {id:"memory-match",icon:"🃏",category:"puzzle",name:"تطابق الذاكرة",original:"Memory Match",description:"اعثر على البطاقات المتطابقة واختبر ذاكرتك."},
+  {id:"star-defender",icon:"🚀",category:"action",name:"مدافع النجوم",original:"Star Defender",description:"دافع عن نفسك في مواجهة التحديات الفضائية."},
+  {id:"dino-run",icon:"🦖",category:"action",name:"عدّاء الديناصور",original:"Dino Run",description:"اركض واقفز لتجاوز العقبات."},
+  {id:"piano-tap",icon:"🎹",category:"arcade",name:"نقر البيانو",original:"Piano Tap",description:"انقر المفاتيح بإيقاع سريع ودقيق."},
+  {id:"cross-road",icon:"🐸",category:"arcade",name:"عبور الطريق",original:"Cross Road",description:"اعبر الطريق وتجنب المركبات والعقبات."},
+  {id:"slide-puzzle",icon:"🧩",category:"puzzle",name:"الأحجية المنزلقة",original:"Slide Puzzle",description:"رتّب القطع للوصول إلى الصورة الصحيحة."},
+  {id:"fruit-slice",icon:"🔪",category:"action",name:"تقطيع الفاكهة",original:"Fruit Slice",description:"اقطع الفواكه وتجنب الأهداف الخطرة."},
+  {id:"bubble-shooter",icon:"🫧",category:"arcade",name:"قاذف الفقاعات",original:"Bubble Shooter",description:"طابق الفقاعات المتشابهة لإزالتها."},
+  {id:"sudoku",icon:"🔢",category:"puzzle",name:"سودوكو",original:"Sudoku",description:"املأ الشبكة بالأرقام وفق القواعد."},
+  {id:"merge-drop",icon:"🍉",category:"puzzle",name:"دمج الفواكه",original:"Merge Drop",description:"ادمج العناصر المتشابهة لصنع عناصر أكبر."},
+  {id:"water-sort",icon:"🧪",category:"puzzle",name:"فرز الألوان",original:"Water Sort",description:"رتّب السوائل الملونة في الأنابيب."},
+  {id:"slingshot",icon:"🏹",category:"action",name:"المقلاع",original:"Slingshot",description:"صوّب بدقة وأطلق المقذوف نحو الهدف."},
+  {id:"helix-drop",icon:"🌀",category:"action",name:"السقوط الحلزوني",original:"Helix Drop",description:"وجّه الكرة عبر المسارات الحلزونية."},
+  {id:"gem-match",icon:"💎",category:"puzzle",name:"مطابقة الجواهر",original:"Gem Match",description:"طابق الجواهر واجمع النقاط."},
+  {id:"maze-muncher",icon:"🟡",category:"arcade",name:"آكل المتاهة",original:"Maze Muncher",description:"استكشف المتاهة واجمع العناصر."},
+  {id:"air-hockey",icon:"🏒",category:"arcade",name:"هوكي الطاولة",original:"Air Hockey",description:"نافس خصمك وسجّل الأهداف."},
+  {id:"reversi",icon:"⚪",category:"classic",name:"ريفيرسي",original:"Reversi",description:"اقلب أحجار الخصم وسيطر على اللوحة."},
+  {id:"battleship",icon:"🚢",category:"classic",name:"معركة السفن",original:"Battleship",description:"اكتشف مواقع سفن الخصم قبل أن يكتشفك."},
+  {id:"sokoban",icon:"📦",category:"puzzle",name:"سوكوبان",original:"Sokoban",description:"حرّك الصناديق إلى أماكنها الصحيحة."},
+  {id:"lights-out",icon:"💡",category:"puzzle",name:"إطفاء الأضواء",original:"Lights Out",description:"أطفئ جميع الأضواء بحركات محسوبة."},
+  {id:"hanoi",icon:"🗼",category:"puzzle",name:"أبراج هانوي",original:"Tower of Hanoi",description:"انقل الأقراص وفق القواعد وبأقل حركات."},
+  {id:"pipe-connect",icon:"🔧",category:"puzzle",name:"توصيل الأنابيب",original:"Pipe Connect",description:"صل الأنابيب لتكوين مسار متصل."},
+  {id:"rush-hour",icon:"🚗",category:"puzzle",name:"ساعة الذروة",original:"Rush Hour",description:"حرّك السيارات وافتح طريق الخروج."},
+  {id:"mahjong-link",icon:"🀄",category:"puzzle",name:"ما جونغ",original:"Mahjong Link",description:"اعثر على الأزواج المتشابهة وأزل القطع."},
+  {id:"nonogram",icon:"🎨",category:"puzzle",name:"نونوجرام",original:"Nonogram",description:"اكتشف الصورة المخفية من خلال الأرقام."},
+  {id:"checkers",icon:"🔵",category:"classic",name:"الدامة",original:"Checkers",description:"خطط لحركاتك وتغلب على الخصم."},
+  {id:"snakes-ladders",icon:"🎲",category:"classic",name:"السلالم والثعابين",original:"Snakes and Ladders",description:"تقدم عبر السلالم وتجنب الثعابين."},
+  {id:"hoop-shot",icon:"🏀",category:"action",name:"تسديد السلة",original:"Hoop Shot",description:"صوّب الكرة نحو السلة وسجّل النقاط."},
+  {id:"mini-golf",icon:"⛳",category:"action",name:"الغولف المصغر",original:"Mini Golf",description:"أوصل الكرة إلى الحفرة بأقل عدد من الضربات."},
+  {id:"helicopter",icon:"🚁",category:"arcade",name:"الهليكوبتر",original:"Helicopter",description:"تحكم في الطائرة وتجنب الاصطدام."},
+  {id:"balloon-pop",icon:"🎈",category:"arcade",name:"فرقعة البالونات",original:"Balloon Pop",description:"فرقع البالونات وحقق أعلى نتيجة."},
+  {id:"simon-says",icon:"🎵",category:"arcade",name:"سايمون يقول",original:"Simon Says",description:"تذكر تسلسل الألوان وكرره بشكل صحيح."},
+  {id:"gomoku",icon:"⚫",category:"classic",name:"غوموكو",original:"Gomoku",description:"كوّن خمسة أحجار متتالية للفوز."},
+  {id:"mancala",icon:"🫘",category:"classic",name:"مانكالا",original:"Mancala",description:"خطط لتوزيع الأحجار واجمع أكبر عدد."},
+  {id:"bowling",icon:"🎳",category:"action",name:"البولينغ",original:"Bowling",description:"وجّه الكرة وأسقط أكبر عدد من القوارير."},
+  {id:"penalty-kick",icon:"⚽",category:"action",name:"ركلة الجزاء",original:"Penalty Kick",description:"صوّب الكرة وحاول تسجيل هدف."}
+];
 
-  var CATEGORIES = ['All', 'Arcade', 'Classic', 'Puzzle', 'Action'];
-  var CAT_KEYS = { 'All': 'hub.catAll', 'Arcade': 'hub.catArcade', 'Classic': 'hub.catClassic', 'Puzzle': 'hub.catPuzzle', 'Action': 'hub.catAction' };
-  function catLabel(cat) { return t(CAT_KEYS[cat] || cat); }
+const CATEGORY_NAMES = {
+  all: "الكل",
+  arcade: "أركيد",
+  classic: "كلاسيكية",
+  puzzle: "ألغاز",
+  action: "حركة"
+};
 
-  var grid = document.getElementById('games-grid');
-  var filtersEl = document.getElementById('filters');
-  var emptyEl = document.getElementById('empty');
-  var activeCat = 'All';
+const CATEGORY_NAMES_EN = {
+  arcade: "Arcade",
+  classic: "Classic",
+  puzzle: "Puzzle",
+  action: "Action"
+};
 
-  // ---- build cards (re-run on every language change) ----
-  function renderCards() {
-    grid.innerHTML = '';
-    GAMES.forEach(function (g) {
-      var a = document.createElement('a');
-      a.className = 'card';
-      a.href = g.id + '/';
-      a.dataset.cat = g.category;
-      a.innerHTML =
-        '<span class="badge">' + catLabel(g.category).toUpperCase() + '</span>' +
-        '<div class="icon" aria-hidden="true">' + g.icon + '</div>' +
-        '<div class="name">' + t(g.nameKey) + '</div>' +
-        '<div class="desc">' + t(g.descKey) + '</div>' +
-        '<div class="play">' + t('hub.playCard') + '</div>';
-      grid.appendChild(a);
-    });
+const grid = document.getElementById("games-grid");
+const searchInput = document.getElementById("game-search");
+const resultsCount = document.getElementById("results-count");
+const resultsLabel = document.getElementById("results-label");
+const emptyState = document.getElementById("empty-state");
+const filterButtons = Array.from(document.querySelectorAll(".filter-btn"));
+
+let activeCategory = "all";
+let searchTerm = "";
+
+function createGameCard(game) {
+  const card = document.createElement("article");
+  card.className = "game-card";
+
+  const top = document.createElement("div");
+  top.className = "card-top";
+
+  const icon = document.createElement("div");
+  icon.className = "game-icon";
+  icon.setAttribute("aria-hidden", "true");
+  icon.textContent = game.icon;
+
+  const tag = document.createElement("span");
+  tag.className = "category-tag " + game.category;
+  tag.textContent = CATEGORY_NAMES[game.category];
+
+  top.append(icon, tag);
+
+  const title = document.createElement("h3");
+  title.textContent = game.name;
+
+  const original = document.createElement("div");
+  original.className = "game-original";
+  original.textContent = game.original;
+
+  const description = document.createElement("p");
+  description.className = "game-description";
+  description.textContent = game.description;
+
+  const link = document.createElement("a");
+  link.className = "play-link";
+  link.href = "./" + encodeURIComponent(game.id) + "/";
+  link.setAttribute("aria-label", "العب " + game.name);
+
+  const linkText = document.createElement("span");
+  linkText.textContent = "العب الآن";
+
+  const playIcon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  playIcon.setAttribute("viewBox", "0 0 24 24");
+  playIcon.setAttribute("fill", "none");
+  playIcon.setAttribute("stroke", "currentColor");
+  playIcon.setAttribute("stroke-width", "2");
+  playIcon.setAttribute("stroke-linecap", "round");
+  playIcon.setAttribute("stroke-linejoin", "round");
+
+  const playPath = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  playPath.setAttribute("d", "m9 18 9-6-9-6z");
+  playIcon.appendChild(playPath);
+
+  link.append(linkText, playIcon);
+  card.append(top, title, original, description, link);
+
+  return card;
+}
+
+function renderGames() {
+  const normalizedSearch = searchTerm.trim().toLocaleLowerCase("ar");
+
+  const filtered = GAMES.filter(game => {
+    const matchesCategory =
+      activeCategory === "all" || game.category === activeCategory;
+
+    const searchable = [
+      game.name,
+      game.original,
+      game.description,
+      game.id,
+      CATEGORY_NAMES[game.category],
+      CATEGORY_NAMES_EN[game.category]
+    ].join(" ").toLocaleLowerCase("ar");
+
+    return matchesCategory && (!normalizedSearch || searchable.includes(normalizedSearch));
+  });
+
+  const fragment = document.createDocumentFragment();
+  filtered.forEach(game => fragment.appendChild(createGameCard(game)));
+
+  grid.replaceChildren(fragment);
+  resultsCount.textContent = filtered.length;
+  resultsLabel.textContent = activeCategory === "all"
+    ? "جميع الألعاب"
+    : "تصنيف " + CATEGORY_NAMES[activeCategory];
+
+  emptyState.classList.toggle("show", filtered.length === 0);
+  grid.style.display = filtered.length === 0 ? "none" : "grid";
+}
+
+function setCategory(category, updateUrl = true) {
+  if (!Object.prototype.hasOwnProperty.call(CATEGORY_NAMES, category)) {
+    category = "all";
   }
 
-  // ---- build filter chips (re-run on every language change) ----
-  function renderChips() {
-    filtersEl.innerHTML = '';
-    CATEGORIES.forEach(function (cat) {
-      var count = cat === 'All' ? GAMES.length : GAMES.filter(function (g) { return g.category === cat; }).length;
-      if (count === 0) return;
-      var b = document.createElement('button');
-      b.className = 'chip';
-      b.dataset.cat = cat;
-      b.innerHTML = catLabel(cat) + '<span class="num">' + count + '</span>';
-      b.addEventListener('click', function () { applyFilter(cat, true); });
-      filtersEl.appendChild(b);
-    });
-  }
+  activeCategory = category;
 
-  // ---- filtering with deep links (?cat=puzzle or #puzzle) ----
-  function normalize(s) {
-    if (!s) return 'All';
-    var m = { all: 'All', arcade: 'Arcade', classic: 'Classic', puzzle: 'Puzzle', action: 'Action' };
-    return m[String(s).toLowerCase()] || 'All';
-  }
+  filterButtons.forEach(button => {
+    const isActive = button.dataset.category === category;
+    button.classList.toggle("active", isActive);
+    button.setAttribute("aria-pressed", String(isActive));
+  });
 
-  function applyFilter(cat, updateUrl) {
-    activeCat = cat;
-    var cards = grid.querySelectorAll('.card');
-    var shown = 0;
-    for (var i = 0; i < cards.length; i++) {
-      var match = (cat === 'All' || cards[i].dataset.cat === cat);
-      cards[i].classList.toggle('hidden', !match);
-      if (match) shown++;
+  if (updateUrl) {
+    const url = new URL(window.location.href);
+
+    if (category === "all") {
+      url.searchParams.delete("cat");
+      if (["#arcade", "#classic", "#puzzle", "#action"].includes(url.hash)) {
+        url.hash = "";
+      }
+    } else {
+      url.searchParams.set("cat", category);
+      url.hash = category;
     }
-    emptyEl.classList.toggle('hidden', shown > 0);
-    var chips = filtersEl.querySelectorAll('.chip');
-    for (var c = 0; c < chips.length; c++) {
-      chips[c].classList.toggle('active', chips[c].dataset.cat === cat);
-    }
-    document.title = (cat === 'All' ? t('hub.docTitle') : t('hub.docTitleCat', { cat: catLabel(cat) }));
-    if (updateUrl && window.history && history.replaceState) {
-      /* Keep other params (notably ?lang=) so a filtered view stays shareable
-         in the language the visitor picked. */
-      var parts = location.search.replace(/^\?/, '').split('&').filter(function (p) {
-        return p && !/^cat=/.test(p);
-      });
-      if (cat !== 'All') parts.push('cat=' + cat.toLowerCase());
-      history.replaceState(null, '', location.pathname + (parts.length ? '?' + parts.join('&') : '') + location.hash);
-    }
+
+    history.replaceState(null, "", url.pathname + url.search + url.hash);
   }
 
-  function initialCat() {
-    var fromQuery = /[?&]cat=([^&]+)/.exec(location.search);
-    if (fromQuery) return normalize(decodeURIComponent(fromQuery[1]));
-    if (location.hash) return normalize(location.hash.slice(1));
-    return 'All';
+  renderGames();
+}
+
+filterButtons.forEach(button => {
+  button.addEventListener("click", () => {
+    setCategory(button.dataset.category);
+  });
+});
+
+searchInput.addEventListener("input", event => {
+  searchTerm = event.target.value;
+  renderGames();
+});
+
+function readInitialCategory() {
+  const params = new URLSearchParams(window.location.search);
+  const queryCategory = params.get("cat");
+  const hashCategory = window.location.hash.replace("#", "");
+
+  if (queryCategory && Object.prototype.hasOwnProperty.call(CATEGORY_NAMES, queryCategory)) {
+    return queryCategory;
   }
 
-  // ===== JSON-LD ItemList for SEO =====
-  function buildLD() {
-    var ld = {
-      '@context': 'https://schema.org',
-      '@type': 'ItemList',
-      'name': t('hub.ldName'),
-      'itemListElement': GAMES.map(function (g, i) {
-        return {
-          '@type': 'ListItem',
-          'position': i + 1,
-          'name': t(g.nameKey),
-          'url': (location.origin + location.pathname.replace(/\/[^/]*$/, '/') + g.id + '/')
-        };
-      })
-    };
-    document.getElementById('ld-json').textContent = JSON.stringify(ld);
+  if (hashCategory && Object.prototype.hasOwnProperty.call(CATEGORY_NAMES, hashCategory)) {
+    return hashCategory;
   }
 
-  function renderAll() {
-    renderCards();
-    renderChips();
-    document.getElementById('games-count').textContent = t('hub.count', { n: GAMES.length });
-    buildLD();
-    applyFilter(activeCat, false);
-  }
+  return "all";
+}
 
-  renderAll();
-  applyFilter(initialCat(), false);
-  window.addEventListener('hashchange', function () { applyFilter(normalize(location.hash.slice(1)), false); });
-  WG.onChange(renderAll);
-})();
+document.getElementById("total-count").textContent = GAMES.length + " لعبة";
+document.getElementById("current-year").textContent = new Date().getFullYear();
+
+setCategory(readInitialCategory(), false);
+
+/* تحديث بيانات قائمة الألعاب لمحركات البحث */
+const itemList = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "ألعاب WEBTN Games",
+  "numberOfItems": GAMES.length,
+  "itemListElement": GAMES.map((game, index) => ({
+    "@type": "ListItem",
+    "position": index + 1,
+    "name": game.name,
+    "url": "https://webtn-dev.github.io/webtn-games/" + encodeURIComponent(game.id) + "/"
+  }))
+};
+
+const schema = document.createElement("script");
+schema.type = "application/ld+json";
+schema.textContent = JSON.stringify(itemList);
+document.head.appendChild(schema);
 </script>
+
 </body>
 </html>
