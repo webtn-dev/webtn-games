@@ -1,5 +1,7 @@
 # 🎮 Web Games
 
+![CI](https://github.com/webtn-dev/webtn-games/actions/workflows/checks.yml/badge.svg?branch=main)
+
 > A collection of free online games — no install, no signup, no downloads. Every game is a single self-contained HTML file that plays instantly in your browser.
 > Made by [@mashukui](https://github.com/mashukui)
 
