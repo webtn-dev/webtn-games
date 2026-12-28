@@ -5,13 +5,13 @@
 > A collection of free online games — no install, no signup, no downloads. Every game is a single self-contained HTML file that plays instantly in your browser.
 > Made by [@mashukui](https://github.com/mashukui)
 
-[![Play Online](https://img.shields.io/badge/%F0%9F%8E%AE_Play-GitHub_Pages-ff9f1c?style=flat-square)](https://mashukui.github.io/web-games/)
-[![Games](https://img.shields.io/badge/Games-48-4db6ac?style=flat-square)](https://mashukui.github.io/web-games/)
+[![Play Online](https://img.shields.io/badge/%F0%9F%8E%AE_Play-GitHub_Pages-ff9f1c?style=flat-square)](https://webtn-dev.github.io/webtn-games/)
+[![Games](https://img.shields.io/badge/Games-48-4db6ac?style=flat-square)](https://webtn-dev.github.io/webtn-games/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](./LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](./)
 [![Made with Vanilla JS](https://img.shields.io/badge/Made%20with%20Vanilla%20JS-f7df1e?style=flat-square&logo=javascript&logoColor=black)](./index.html)
 
-**🎮 Play the whole collection:** https://mashukui.github.io/web-games/
+**🎮 Play the whole collection:** https://webtn-dev.github.io/webtn-games/
 
 ---
 
@@ -19,56 +19,56 @@
 
 | Game | | Category | One-liner | Play |
 |---|:---:|:---:|---|---|
-| **Ant Flap** | 🐜 | Arcade | A tiny flying ant adventure — tap to flap, squeeze through the branches | [Play](https://mashukui.github.io/web-games/ant-flap/) |
-| **Ant Jump** | 🦗 | Arcade | Bounce the ant up endless platforms — moving, fragile and springy ones ahead | [Play](https://mashukui.github.io/web-games/ant-jump/) |
-| **Block Drop** | 🧊 | Arcade | Falling blocks, perfect clears. Speed up, survive, stack them high | [Play](https://mashukui.github.io/web-games/block-drop/) |
-| **Breakout** | 🧱 | Arcade | Angle-perfect paddle physics, brick-shattering particles, endless levels | [Play](https://mashukui.github.io/web-games/breakout/) |
-| **Paddle Duel** | 🏓 | Arcade | Pong-style paddle duel vs AI in three difficulties. First to 7 wins | [Play](https://mashukui.github.io/web-games/paddle-duel/) |
-| **Stack Tower** | 🏗️ | Arcade | One tap, one block. Line up each layer and build the tallest tower you can | [Play](https://mashukui.github.io/web-games/stack-tower/) |
-| **Whack-a-Mole** | 🔨 | Arcade | 60 seconds of pure reflex. Whack the moles, grab the gold, dodge the bombs | [Play](https://mashukui.github.io/web-games/whack-a-mole/) |
-| **Snake** | 🐍 | Classic | The all-time classic — eat, grow, speed up, don't bite yourself | [Play](https://mashukui.github.io/web-games/snake/) |
-| **Tic Tac Toe** | 🎯 | Classic | Three in a row vs an unbeatable AI — or two players on one device | [Play](https://mashukui.github.io/web-games/tic-tac-toe/) |
-| **Connect Four** | 🔴 | Classic | Drop a disc, line up four. Beat the computer in three difficulties | [Play](https://mashukui.github.io/web-games/connect-four/) |
-| **2048** | 🧮 | Puzzle | Swipe and merge the tiles. Reach 2048, then keep going | [Play](https://mashukui.github.io/web-games/2048/) |
-| **Minesweeper** | 💣 | Puzzle | Three difficulties, first-click-safe, timer & flag counter | [Play](https://mashukui.github.io/web-games/minesweeper/) |
-| **Memory Match** | 🃏 | Puzzle | Flip two cards, remember what you saw, find every pair in three difficulties | [Play](https://mashukui.github.io/web-games/memory-match/) |
-| **Star Defender** | 🚀 | Action | Wave after wave of enemies. Shoot, dodge, survive | [Play](https://mashukui.github.io/web-games/star-defender/) |
-| **Dino Run** | 🦖 | Action | Endless desert dash. Jump the cacti, duck the birds, speed up forever | [Play](https://mashukui.github.io/web-games/dino-run/) |
-| **Piano Tap** | 🎹 | Arcade | Smash the lowest black tile before the board rolls past — touch the white and you are out | [Play](https://mashukui.github.io/web-games/piano-tap/) |
-| **Cross Road** | 🐸 | Arcade | Hop one tile at a time, dodge the traffic and ride the logs across the river | [Play](https://mashukui.github.io/web-games/cross-road/) |
-| **Slide Puzzle** | 🧩 | Puzzle | The classic 15 puzzle — slide the tiles back into order in as few moves as you can | [Play](https://mashukui.github.io/web-games/slide-puzzle/) |
-| **Fruit Slice** | 🔪 | Action | Swipe through the fruit, chain combos and keep well clear of the bombs | [Play](https://mashukui.github.io/web-games/fruit-slice/) |
-| **Bubble Shooter** | 🫧 | Arcade | Aim, fire and match three or more bubbles. Cut a cluster loose and everything below falls | [Play](https://mashukui.github.io/web-games/bubble-shooter/) |
-| **Sudoku** | 🔢 | Puzzle | Three difficulties, every puzzle generated with exactly one solution. Tap a cell, then a number | [Play](https://mashukui.github.io/web-games/sudoku/) |
-| **Merge Drop** | 🍉 | Puzzle | Drop the fruit, merge the matching pairs and grow all the way to the giant | [Play](https://mashukui.github.io/web-games/merge-drop/) |
-| **Water Sort** | 🧪 | Puzzle | Pour the coloured liquids between tubes until every tube holds one colour. Every deal is verified solvable | [Play](https://mashukui.github.io/web-games/water-sort/) |
-| **Slingshot** | 🏹 | Action | Pull back the band, follow the dotted arc and release — the bullseye is worth 100 | [Play](https://mashukui.github.io/web-games/slingshot/) |
-| **Helix Drop** | 🌀 | Action | Spin the helix tower so the ball drops through every gap — red segments end the run | [Play](https://mashukui.github.io/web-games/helix-drop/) |
-| **Gem Match** | 💎 | Puzzle | Swap neighbouring gems, line up three or more and chain cascades for bonus points | [Play](https://mashukui.github.io/web-games/gem-match/) |
-| **Maze Muncher** | 🟡 | Arcade | Eat every dot, dodge four hunting ghosts, and grab a power pellet to bite back | [Play](https://mashukui.github.io/web-games/maze-muncher/) |
-| **Air Hockey** | 🏒 | Arcade | Drag your mallet, shoot the puck with real physics, first to seven goals wins | [Play](https://mashukui.github.io/web-games/air-hockey/) |
-| **Reversi** | ⚪ | Classic | Flank your opponent's discs to flip them. Three AI levels, legal moves highlighted | [Play](https://mashukui.github.io/web-games/reversi/) |
-| **Battleship** | 🚢 | Classic | Place your fleet, then hunt five hidden enemy ships. Three AI levels, one-tap random placement | [Play](https://mashukui.github.io/web-games/battleship/) |
-| **Sokoban** | 📦 | Puzzle | Push every crate onto a target. 30 levels, unlimited undo, stuck warning | [Play](https://mashukui.github.io/web-games/sokoban/) |
-| **Lights Out** | 💡 | Puzzle | Tap a light to flip it and its four neighbours — switch them all off. Every puzzle is solvable | [Play](https://mashukui.github.io/web-games/lights-out/) |
-| **Hanoi** | 🗼 | Puzzle | Move the whole tower to the last peg, one disk at a time — 5 levels, unlimited undo | [Play](https://mashukui.github.io/web-games/hanoi/) |
-| **Pipe Connect** | 🔧 | Puzzle | Rotate the pipes until water reaches the outlet — 12 levels, every board solvable | [Play](https://mashukui.github.io/web-games/pipe-connect/) |
-| **Rush Hour** | 🚗 | Puzzle | Slide the blocking cars aside and drive the red car out of the 6x6 traffic jam — 12 generated levels, every one solvable | [Play](https://mashukui.github.io/web-games/rush-hour/) |
-| **Mahjong Link** | 🀄 | Puzzle | Pair identical tiles with a path of at most two turns. Ten timed levels, and the board never dead-ends | [Play](https://mashukui.github.io/web-games/mahjong-link/) |
-| **Nonogram** | 🎨 | Puzzle | Use the number clues to fill the grid. 12 levels, every puzzle checked for a unique solution | [Play](https://mashukui.github.io/web-games/nonogram/) |
-| **Checkers** | 🔵 | Classic | Forced captures, chain jumps and crowned kings against a computer that really searches ahead | [Play](https://mashukui.github.io/web-games/checkers/) |
-| **Snakes and Ladders** | 🎲 | Classic | Roll the dice and race the CPU to square 100 — ladders lift you, snakes drag you back | [Play](https://mashukui.github.io/web-games/snakes-ladders/) |
-| **Hoop Shot** | 🏀 | Action | Drag back, release, and sink baskets through a moving hoop. 60 seconds, combo multipliers, no defence | [Play](https://mashukui.github.io/web-games/hoop-shot/) |
-| **Mini Golf** | ⛳ | Action | Nine hand-built holes — drag back, release and putt around sand, water and walls | [Play](https://mashukui.github.io/web-games/mini-golf/) |
-| **Helicopter** | 🚁 | Arcade | Hold to climb through an endless cave that keeps narrowing. One touch of rock ends the run | [Play](https://mashukui.github.io/web-games/helicopter/) |
-| **Balloon Pop** | 🎈 | Arcade | Burst every balloon, dodge the bombs and chain a combo in 60 seconds | [Play](https://mashukui.github.io/web-games/balloon-pop/) |
-| **Simon Says** | 🎵 | Arcade | Watch the four lights and repeat the pattern. One extra step every round | [Play](https://mashukui.github.io/web-games/simon-says/) |
-| **Gomoku** | ⚫ | Classic | Classic five in a row against a smart computer on a 15×15 board | [Play](https://mashukui.github.io/web-games/gomoku/) |
-| **Mancala** | 🫘 | Classic | Sow seeds, capture from empty pits and earn extra turns in this classic board game | [Play](https://mashukui.github.io/web-games/mancala/) |
-| **Bowling** | 🎳 | Action | Swipe up to bowl: aim the line, add spin and chase a perfect 300 | [Play](https://mashukui.github.io/web-games/bowling/) |
-| **Penalty Kick** | ⚽ | Action | Shoot and save in a five-round shootout — beat the keeper, then guess the right corner | [Play](https://mashukui.github.io/web-games/penalty-kick/) |
+| **Ant Flap** | 🐜 | Arcade | A tiny flying ant adventure — tap to flap, squeeze through the branches | [Play](https://webtn-dev.github.io/webtn-games/ant-flap/) |
+| **Ant Jump** | 🦗 | Arcade | Bounce the ant up endless platforms — moving, fragile and springy ones ahead | [Play](https://webtn-dev.github.io/webtn-games/ant-jump/) |
+| **Block Drop** | 🧊 | Arcade | Falling blocks, perfect clears. Speed up, survive, stack them high | [Play](https://webtn-dev.github.io/webtn-games/block-drop/) |
+| **Breakout** | 🧱 | Arcade | Angle-perfect paddle physics, brick-shattering particles, endless levels | [Play](https://webtn-dev.github.io/webtn-games/breakout/) |
+| **Paddle Duel** | 🏓 | Arcade | Pong-style paddle duel vs AI in three difficulties. First to 7 wins | [Play](https://webtn-dev.github.io/webtn-games/paddle-duel/) |
+| **Stack Tower** | 🏗️ | Arcade | One tap, one block. Line up each layer and build the tallest tower you can | [Play](https://webtn-dev.github.io/webtn-games/stack-tower/) |
+| **Whack-a-Mole** | 🔨 | Arcade | 60 seconds of pure reflex. Whack the moles, grab the gold, dodge the bombs | [Play](https://webtn-dev.github.io/webtn-games/whack-a-mole/) |
+| **Snake** | 🐍 | Classic | The all-time classic — eat, grow, speed up, don't bite yourself | [Play](https://webtn-dev.github.io/webtn-games/snake/) |
+| **Tic Tac Toe** | 🎯 | Classic | Three in a row vs an unbeatable AI — or two players on one device | [Play](https://webtn-dev.github.io/webtn-games/tic-tac-toe/) |
+| **Connect Four** | 🔴 | Classic | Drop a disc, line up four. Beat the computer in three difficulties | [Play](https://webtn-dev.github.io/webtn-games/connect-four/) |
+| **2048** | 🧮 | Puzzle | Swipe and merge the tiles. Reach 2048, then keep going | [Play](https://webtn-dev.github.io/webtn-games/2048/) |
+| **Minesweeper** | 💣 | Puzzle | Three difficulties, first-click-safe, timer & flag counter | [Play](https://webtn-dev.github.io/webtn-games/minesweeper/) |
+| **Memory Match** | 🃏 | Puzzle | Flip two cards, remember what you saw, find every pair in three difficulties | [Play](https://webtn-dev.github.io/webtn-games/memory-match/) |
+| **Star Defender** | 🚀 | Action | Wave after wave of enemies. Shoot, dodge, survive | [Play](https://webtn-dev.github.io/webtn-games/star-defender/) |
+| **Dino Run** | 🦖 | Action | Endless desert dash. Jump the cacti, duck the birds, speed up forever | [Play](https://webtn-dev.github.io/webtn-games/dino-run/) |
+| **Piano Tap** | 🎹 | Arcade | Smash the lowest black tile before the board rolls past — touch the white and you are out | [Play](https://webtn-dev.github.io/webtn-games/piano-tap/) |
+| **Cross Road** | 🐸 | Arcade | Hop one tile at a time, dodge the traffic and ride the logs across the river | [Play](https://webtn-dev.github.io/webtn-games/cross-road/) |
+| **Slide Puzzle** | 🧩 | Puzzle | The classic 15 puzzle — slide the tiles back into order in as few moves as you can | [Play](https://webtn-dev.github.io/webtn-games/slide-puzzle/) |
+| **Fruit Slice** | 🔪 | Action | Swipe through the fruit, chain combos and keep well clear of the bombs | [Play](https://webtn-dev.github.io/webtn-games/fruit-slice/) |
+| **Bubble Shooter** | 🫧 | Arcade | Aim, fire and match three or more bubbles. Cut a cluster loose and everything below falls | [Play](https://webtn-dev.github.io/webtn-games/bubble-shooter/) |
+| **Sudoku** | 🔢 | Puzzle | Three difficulties, every puzzle generated with exactly one solution. Tap a cell, then a number | [Play](https://webtn-dev.github.io/webtn-games/sudoku/) |
+| **Merge Drop** | 🍉 | Puzzle | Drop the fruit, merge the matching pairs and grow all the way to the giant | [Play](https://webtn-dev.github.io/webtn-games/merge-drop/) |
+| **Water Sort** | 🧪 | Puzzle | Pour the coloured liquids between tubes until every tube holds one colour. Every deal is verified solvable | [Play](https://webtn-dev.github.io/webtn-games/water-sort/) |
+| **Slingshot** | 🏹 | Action | Pull back the band, follow the dotted arc and release — the bullseye is worth 100 | [Play](https://webtn-dev.github.io/webtn-games/slingshot/) |
+| **Helix Drop** | 🌀 | Action | Spin the helix tower so the ball drops through every gap — red segments end the run | [Play](https://webtn-dev.github.io/webtn-games/helix-drop/) |
+| **Gem Match** | 💎 | Puzzle | Swap neighbouring gems, line up three or more and chain cascades for bonus points | [Play](https://webtn-dev.github.io/webtn-games/gem-match/) |
+| **Maze Muncher** | 🟡 | Arcade | Eat every dot, dodge four hunting ghosts, and grab a power pellet to bite back | [Play](https://webtn-dev.github.io/webtn-games/maze-muncher/) |
+| **Air Hockey** | 🏒 | Arcade | Drag your mallet, shoot the puck with real physics, first to seven goals wins | [Play](https://webtn-dev.github.io/webtn-games/air-hockey/) |
+| **Reversi** | ⚪ | Classic | Flank your opponent's discs to flip them. Three AI levels, legal moves highlighted | [Play](https://webtn-dev.github.io/webtn-games/reversi/) |
+| **Battleship** | 🚢 | Classic | Place your fleet, then hunt five hidden enemy ships. Three AI levels, one-tap random placement | [Play](https://webtn-dev.github.io/webtn-games/battleship/) |
+| **Sokoban** | 📦 | Puzzle | Push every crate onto a target. 30 levels, unlimited undo, stuck warning | [Play](https://webtn-dev.github.io/webtn-games/sokoban/) |
+| **Lights Out** | 💡 | Puzzle | Tap a light to flip it and its four neighbours — switch them all off. Every puzzle is solvable | [Play](https://webtn-dev.github.io/webtn-games/lights-out/) |
+| **Hanoi** | 🗼 | Puzzle | Move the whole tower to the last peg, one disk at a time — 5 levels, unlimited undo | [Play](https://webtn-dev.github.io/webtn-games/hanoi/) |
+| **Pipe Connect** | 🔧 | Puzzle | Rotate the pipes until water reaches the outlet — 12 levels, every board solvable | [Play](https://webtn-dev.github.io/webtn-games/pipe-connect/) |
+| **Rush Hour** | 🚗 | Puzzle | Slide the blocking cars aside and drive the red car out of the 6x6 traffic jam — 12 generated levels, every one solvable | [Play](https://webtn-dev.github.io/webtn-games/rush-hour/) |
+| **Mahjong Link** | 🀄 | Puzzle | Pair identical tiles with a path of at most two turns. Ten timed levels, and the board never dead-ends | [Play](https://webtn-dev.github.io/webtn-games/mahjong-link/) |
+| **Nonogram** | 🎨 | Puzzle | Use the number clues to fill the grid. 12 levels, every puzzle checked for a unique solution | [Play](https://webtn-dev.github.io/webtn-games/nonogram/) |
+| **Checkers** | 🔵 | Classic | Forced captures, chain jumps and crowned kings against a computer that really searches ahead | [Play](https://webtn-dev.github.io/webtn-games/checkers/) |
+| **Snakes and Ladders** | 🎲 | Classic | Roll the dice and race the CPU to square 100 — ladders lift you, snakes drag you back | [Play](https://webtn-dev.github.io/webtn-games/snakes-ladders/) |
+| **Hoop Shot** | 🏀 | Action | Drag back, release, and sink baskets through a moving hoop. 60 seconds, combo multipliers, no defence | [Play](https://webtn-dev.github.io/webtn-games/hoop-shot/) |
+| **Mini Golf** | ⛳ | Action | Nine hand-built holes — drag back, release and putt around sand, water and walls | [Play](https://webtn-dev.github.io/webtn-games/mini-golf/) |
+| **Helicopter** | 🚁 | Arcade | Hold to climb through an endless cave that keeps narrowing. One touch of rock ends the run | [Play](https://webtn-dev.github.io/webtn-games/helicopter/) |
+| **Balloon Pop** | 🎈 | Arcade | Burst every balloon, dodge the bombs and chain a combo in 60 seconds | [Play](https://webtn-dev.github.io/webtn-games/balloon-pop/) |
+| **Simon Says** | 🎵 | Arcade | Watch the four lights and repeat the pattern. One extra step every round | [Play](https://webtn-dev.github.io/webtn-games/simon-says/) |
+| **Gomoku** | ⚫ | Classic | Classic five in a row against a smart computer on a 15×15 board | [Play](https://webtn-dev.github.io/webtn-games/gomoku/) |
+| **Mancala** | 🫘 | Classic | Sow seeds, capture from empty pits and earn extra turns in this classic board game | [Play](https://webtn-dev.github.io/webtn-games/mancala/) |
+| **Bowling** | 🎳 | Action | Swipe up to bowl: aim the line, add spin and chase a perfect 300 | [Play](https://webtn-dev.github.io/webtn-games/bowling/) |
+| **Penalty Kick** | ⚽ | Action | Shoot and save in a five-round shootout — beat the keeper, then guess the right corner | [Play](https://webtn-dev.github.io/webtn-games/penalty-kick/) |
 
-Filter the collection by category on the [hub page](https://mashukui.github.io/web-games/) — e.g. [`?cat=puzzle`](https://mashukui.github.io/web-games/?cat=puzzle).
+Filter the collection by category on the [hub page](https://webtn-dev.github.io/webtn-games/) — e.g. [`?cat=puzzle`](https://webtn-dev.github.io/webtn-games/?cat=puzzle).
 
 ## ✨ Shared Features
 
@@ -87,7 +87,7 @@ Every game in this collection follows the same engineering spec:
 ## 🚀 Run Locally
 
 ```bash
-git clone https://github.com/mashukui/web-games.git
+git clone https://github.com/webtn-dev/webtn-games.git
 cd web-games
 python3 -m http.server 8080
 # open http://localhost:8080
@@ -197,4 +197,4 @@ Quality over quantity — a polished game people replay beats ten rough ones.
 
 ---
 
-**中文说明**:本项目是一个纯前端网页小游戏合集(48 款),每款游戏均为零依赖的单文件 HTML5 游戏,内置 8 语言界面,PC 与手机端均已适配,MIT 协议开源。作者:马哥python说(@mashukui)。在线试玩:https://mashukui.github.io/web-games/
+**中文说明**:本项目是一个纯前端网页小游戏合集(48 款),每款游戏均为零依赖的单文件 HTML5 游戏,内置 8 语言界面,PC 与手机端均已适配,MIT 协议开源。作者:马哥python说(@mashukui)。在线试玩:https://webtn-dev.github.io/webtn-games/
