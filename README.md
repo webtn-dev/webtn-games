@@ -88,7 +88,7 @@ Every game in this collection follows the same engineering spec:
 
 ```bash
 git clone https://github.com/webtn-dev/webtn-games.git
-cd web-games
+cd webtn-games
 python3 -m http.server 8080
 # open http://localhost:8080
 ```
